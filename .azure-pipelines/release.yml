@@ -46,8 +46,8 @@ parameters:
       - id: windows_arm64
         jobName: 'Windows (ARM64)'
         runtime: win-arm64
-        pool: GitClientPME-1ESHostedPool-intel-pc
-        image: win-x86_64-ado1es
+        pool: GitClientPME-1ESHostedPool-arm64-pc
+        image: win-arm64-ado1es
         os: windows
 
   - name: macos_matrix
